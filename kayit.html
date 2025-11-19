@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Müşteri Kaydı — Kuantum</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .kayit-container { max-width: 600px; margin: 60px auto; padding: 40px; background: #fff; border-radius: 20px; box-shadow: 0 20px 40px rgba(0,0,0,0.1); }
+    .form-group { margin-bottom: 20px; }
+    .form-group label { display: block; margin-bottom: 8px; color: var(--black); font-weight: 700; }
+    .form-group input { width: 100%; padding: 12px; border: 1.5px solid rgba(242,180,0,0.2); border-radius: 10px; font-size: 15px; }
+    .form-group input:focus { outline: none; border-color: var(--yellow); box-shadow: 0 0 0 3px rgba(242,180,0,0.1); }
+    .submit-btn { width: 100%; padding: 14px; background: linear-gradient(135deg, var(--black) 0%, #2d2d2d 100%); color: #fff; border: none; border-radius: 12px; font-weight: 800; cursor: pointer; font-size: 16px; margin-top: 20px; }
+    .submit-btn:hover { transform: translateY(-2px); }
+    .message { margin-top: 20px; padding: 15px; border-radius: 10px; text-align: center; font-weight: 700; }
+    .success { background: rgba(76,209,98,0.2); color: #2d5f2d; border: 1px solid rgba(76,209,98,0.3); }
+    .error { background: rgba(239,68,68,0.2); color: #7f1d1d; border: 1px solid rgba(239,68,68,0.3); }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo">K</div>
+        <div class="socials">
+          <a aria-label="instagram" href="#">📷</a>
+          <a aria-label="whatsapp" href="#">💬</a>
+        </div>
+      </div>
+      <nav class="main-nav" role="navigation" aria-label="Ana menü">
+        <a class="nav-item" href="index.html">Ana Sayfa</a>
+        <a class="nav-item" href="events.html">Etkinlikler</a>
+        <a class="nav-item" href="about.html">Hakkımızda</a>
+        <a class="nav-item active" href="kayit.html">Müşteri Kaydı</a>
+        <a class="nav-item" href="contact.html">İletişim</a>
+      </nav>
+      <button id="sideMenuBtn" class="side-menu-btn" aria-label="Etkinlikler Menü">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" style="padding: 40px 0;">
+      <div class="container hero-inner">
+        <h1 class="hero-title">Müşteri Kaydı</h1>
+        <p class="hero-sub">Etkinliklere katılmak için lütfen bilgilerinizi girin</p>
+      </div>
+    </section>
+
+    <section class="events" style="padding: 30px 0;">
+      <div class="kayit-container">
+        <form id="kayitForm">
+          <div class="form-group">
+            <label for="isim">İsim *</label>
+            <input type="text" id="isim" name="isim" placeholder="Örnek: Ahmet" required>
+          </div>
+
+          <div class="form-group">
+            <label for="soyisim">Soyisim *</label>
+            <input type="text" id="soyisim" name="soyisim" placeholder="Örnek: Yilmaz" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">E-posta *</label>
+            <input type="email" id="email" name="email" placeholder="Örnek: ahmet@example.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="telefon">Telefon *</label>
+            <input type="tel" id="telefon" name="telefon" placeholder="Örnek: 05551234567" required>
+          </div>
+
+          <button type="submit" class="submit-btn">Kaydı Tamamla</button>
+          <div id="message"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-col about"><div class="logo-square">K</div><div><h3 class="footer-brand">Kuantum</h3><p>Türkiye'nin önde gelen etkinlik platformu.</p></div></div>
+      <div class="footer-col links"><h4>Hızlı Bağlantılar</h4><ul><li><a href="events.html">Etkinlikler</a></li><li><a href="kayit.html">Müşteri Kaydı</a></li><li><a href="contact.html">İletişim</a></li></ul></div>
+      <div class="footer-col follow"><h4>Bizi Takip Edin</h4><div class="social-icons"><a href="#">📷</a><a href="#">💬</a></div></div>
+    </div>
+  </footer>
+
+  <!-- Side panel (global) -->
+  <div id="sidePanelBackdrop" class="side-panel-backdrop" aria-hidden="true"></div>
+  <aside id="sidePanel" class="side-panel" aria-hidden="true">
+    <div class="side-panel-inner">
+      <div class="side-panel-pages">
+        <p class="side-panel-label">Menü</p>
+        <ul class="side-panel-list side-panel-nav-list">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="events.html">Etkinlikler</a></li>
+          <li><a href="about.html">Hakkımızda</a></li>
+          <li><a href="contact.html">İletişim</a></li>
+        </ul>
+      </div>
+      <div class="side-panel-divider"></div>
+      <div class="side-panel-header">
+        <h3>Popüler Etkinlikler</h3>
+        <button id="sidePanelClose" class="side-panel-close" aria-label="Kapat">✕</button>
+      </div>
+      <ul class="side-panel-list">
+        <li><a href="#psikoloji" data-key="psikoloji">Psikoloji Zirvesi</a></li>
+        <li><a href="#hukuk" data-key="hukuk">Hukuk</a></li>
+        <li><a href="#psikiyatri" data-key="psikiyatri">Psikiyatri</a></li>
+        <li><a href="#egitim" data-key="egitim">Eğitim</a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+  <script src="script.js"></script>
+  <script>
+    (function(){
+      function initSidePanel(){
+        var btn=document.getElementById('sideMenuBtn');
+        var panel=document.getElementById('sidePanel');
+        var backdrop=document.getElementById('sidePanelBackdrop');
+        var closeBtn=document.getElementById('sidePanelClose');
+        if(!btn||!panel||!backdrop)return;
+        function open(){panel.classList.add('active');backdrop.classList.add('active');document.body.style.overflow='hidden';}
+        function close(){panel.classList.remove('active');backdrop.classList.remove('active');document.body.style.overflow='';}
+        btn.addEventListener('click',function(e){e.preventDefault();panel.classList.contains('active')?close():open();});
+        backdrop.addEventListener('click',close);
+        if(closeBtn)closeBtn.addEventListener('click',close);
+      }
+      if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',initSidePanel);}else{initSidePanel();}
+    })();
+  </script>
+  <script>
+    document.getElementById('kayitForm').addEventListener('submit', async function(e) {
+      e.preventDefault();
+      
+      const isim = document.getElementById('isim').value.trim();
+      const soyisim = document.getElementById('soyisim').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const telefon = document.getElementById('telefon').value.trim();
+      const msgDiv = document.getElementById('message');
+      
+      if (!isim || !soyisim || !email || !telefon) {
+        msgDiv.className = 'message error';
+        msgDiv.innerText = '❌ Tüm alanları doldurmanız gerekir.';
+        return;
+      }
+      
+      try {
+        const response = await fetch('http://localhost:3000/api/musteri/kayit', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ isim, soyisim, email, telefon })
+        });
+        
+        const data = await response.json();
+        
+        if (response.ok) {
+          msgDiv.className = 'message success';
+          msgDiv.innerText = '✓ Kaydınız başarıyla tamamlandı! Teşekkür ederiz.';
+          document.getElementById('kayitForm').reset();
+        } else {
+          msgDiv.className = 'message error';
+          msgDiv.innerText = '❌ ' + (data.error || 'Bir hata oluştu.');
+        }
+      } catch (err) {
+        msgDiv.className = 'message error';
+        msgDiv.innerText = '❌ Sunucu bağlantısı başarısız. Backend çalışıyor mu?';
+        console.error(err);
+      }
+    });
+  </script>
+</body>
+</html>

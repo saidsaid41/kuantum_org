@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tüm Etkinlikler — Kuantum</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo">K</div>
+        <div class="socials">
+          <a aria-label="instagram" href="#">📷</a>
+          <a aria-label="whatsapp" href="#">💬</a>
+        </div>
+      </div>
+        <nav class="main-nav" role="navigation" aria-label="Ana menü">
+            <a class="nav-item" href="index.html">Ana Sayfa</a>
+            <a class="nav-item active" href="events.html">Etkinlikler</a>
+            
+            <a class="nav-item" href="about.html">Hakkımızda</a>
+            <a class="nav-item" href="contact.html">İletişim</a>
+        </nav>
+        <button id="sideMenuBtn" class="side-menu-btn" aria-label="Etkinlikler Menü">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <h1 class="hero-title">Tüm Etkinlikler</h1>
+        <p class="hero-sub">Kariyerinizi geliştirecek etkinlikler</p>
+
+        <div class="filters" style="display:flex;gap:12px;justify-content:center;margin-top:22px;flex-wrap:wrap">
+          <button class="btn btn-outline active-filter" data-key="tumu">Tümü</button>
+          <button class="btn btn-outline" data-key="psikoloji">Psikoloji</button>
+          <button class="btn btn-outline" data-key="hukuk">Hukuk</button>
+          <button class="btn btn-outline" data-key="psikiyatri">Psikiyatri</button>
+          <button class="btn btn-outline" data-key="egitim">Eğitim</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="events" style="padding-top:30px">
+      <div class="container">
+        <div class="cards">
+          <!-- 12 adet kart -->
+          <!-- 1 -->
+          <article class="card" data-product-id="1">
+            <div class="card-media" style="background-image:url('https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=7f4d9b3c9c2f7b9b7c173b9f5c2f2a3c')">
+              <span class="price top">299 TL</span>
+            </div>
+            <div class="card-body">
+              <span class="category">Psikoloji</span>
+              <h3 class="card-title">Psikoloji Zirvesi 2025</h3>
+              <ul class="meta">
+                <li>📅 15 Haziran 2025</li>
+                <li>📍 İstanbul Kongre Merkezi</li>
+              </ul>
+              <a class="card-cta" href="#">Detayları Gör</a>
+            </div>
+          </article>
+
+          <!-- 2 -->
+          <article class="card" data-product-id="2">
+            <div class="card-media" style="background-image:url('https://images.unsplash.com/photo-1554475901-4538ddfbccc2?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=1b7b6f6f1b9f8b6b2f8b6b2f8b6b2f8b')">
+              <span class="price top">349 TL</span>
+            </div>
+            <div class="card-body">
+              <span class="category">Hukuk</span>
+              <h3 class="card-title">Hukuk ve Adalet Konferansı</h3>
+              <ul class="meta">
+                <li>📅 22 Temmuz 2025</li>
+                <li>📍 Ankara Adalet Sarayı</li>
+              </ul>
+              <a class="card-cta" href="#">Detayları Gör</a>
+            </div>
+          </article>
+
+          <!-- 3 -->
+          <article class="card" data-product-id="3">
+            <div class="card-media" style="background-image:url('https://images.unsplash.com/photo-1582719478179-5c0b4f1d1b2d?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=2b1a7f9a3f6d5e6c9e7d8c1f2a3b4c5d')">
+              <span class="price top">399 TL</span>
+            </div>
+            <div class="card-body">
+              <span class="category">Psikiyatri</span>
+              <h3 class="card-title">Psikiyatri Günleri 2025</h3>
+              <ul class="meta">
+                <li>📅 10 Ağustos 2025</li>
+                <li>📍 İzmir Kongre ve Sanat Merkezi</li>
+              </ul>
+              <a class="card-cta" href="#">Detayları Gör</a>
+            </div>
+          </article>
+
+          <!-- 4 -->
+          <article class="card" data-product-id="4">
+            <div class="card-media" style="background-image:url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=6d1b8c8f9f2a6a8b7c5d4e3f2a1b0c9d')">
+              <span class="price top">275 TL</span>
+            </div>
+            <div class="card-body">
+              <span class="category">Eğitim</span>
+              <h3 class="card-title">Eğitim ve Gelişim Sempozyumu</h3>
+              <ul class="meta">
+                <li>📅 5 Eylül 2025</li>
+                <li>📍 Antalya Kültür Merkezi</li>
+              </ul>
+              <a class="card-cta" href="#">Detayları Gör</a>
+            </div>
+          </article>
+
+          <!-- 5 -->
+          <article class="card" data-product-id="5">
+            <div class="card-media" style="background-image:url('https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=...')">
+              <span class="price top">199 TL</span>
+            </div>
+            <div class="card-body">
+              <span class="category">Psikoloji</span>
+              <h3 class="card-title">Çocuk Psikolojisi Atölyesi</h3>
+              <ul class="meta">
+                <li>📅 12 Ekim 2025</li>
+                <li>📍 İstanbul</li>
+              </ul>
+              <a class="card-cta" href="#">Detayları Gör</a>
+            </div>
+          </article>
+
+          <!-- 6 -->
+          <article class="card" data-product-id="6">
+            <div class="card-media" style="background-image:url('https://images.unsplash.com/photo-1487014679447-9f8336841d58?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=...')">
+              <span class="price top">159 TL</span>
+            </div>
+            <div class="card-body">
+              <span class="category">Eğitim</span>
+              <h3 class="card-title">Öğretim Teknolojileri Konferansı</h3>
+              <ul class="meta">
+                <li>📅 02 Kasım 2025</li>
+                <li>📍 İzmir</li>
+              </ul>
+              <a class="card-cta" href="#">Detayları Gör</a>
+            </div>
+          </article>
+
+          <!-- 7 -->
+          <article class="card" data-product-id="7">
+            <div class="card-media" style="background-image:url('https://images.unsplash.com/photo-1508830524289-0adcbe822b40?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=...')">
+              <span class="price top">249 TL</span>
+            </div>
+            <div class="card-body">
+              <span class="category">Hukuk</span>
+              <h3 class="card-title">Ceza Hukuku Semineri</h3>
+              <ul class="meta">
+                <li>📅 18 Aralık 2025</li>
+                <li>📍 Ankara</li>
+              </ul>
+              <a class="card-cta" href="#">Detayları Gör</a>
+            </div>
+          </article>
+
+          <!-- 8 -->
+          <article class="card" data-product-id="8">
+            <div class="card-media" style="background-image:url('https://images.unsplash.com/photo-1494959764136-4f4e6a3f0b82?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=...')">
+              <span class="price top">129 TL</span>
+            </div>
+            <div class="card-body">
+              <span class="category">Psikiyatri</span>
+              <h3 class="card-title">Ruh Sağlığı Paneli</h3>
+              <ul class="meta">
+                <li>📅 07 Ocak 2026</li>
+                <li>📍 İzmir</li>
+              </ul>
+              <a class="card-cta" href="#">Detayları Gör</a>
+            </div>
+          </article>
+
+          <!-- 9 -->
+          <article class="card" data-product-id="9">
+            <div class="card-media" style="background-image:url('https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=...')">
+              <span class="price top">179 TL</span>
+            </div>
+            <div class="card-body">
+              <span class="category">Eğitim</span>
+              <h3 class="card-title">Liderlik Eğitimi</h3>
+              <ul class="meta">
+                <li>📅 22 Şubat 2026</li>
+                <li>📍 Antalya</li>
+              </ul>
+              <a class="card-cta" href="#">Detayları Gör</a>
+            </div>
+          </article>
+
+          <!-- 10 -->
+          <article class="card" data-product-id="10">
+            <div class="card-media" style="background-image:url('https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=...')">
+              <span class="price top">219 TL</span>
+            </div>
+            <div class="card-body">
+              <span class="category">Psikoloji</span>
+              <h3 class="card-title">Davranış Bilimleri Atölyesi</h3>
+              <ul class="meta">
+                <li>📅 10 Mart 2026</li>
+                <li>📍 İstanbul</li>
+              </ul>
+              <a class="card-cta" href="#">Detayları Gör</a>
+            </div>
+          </article>
+
+          <!-- 11 -->
+          <article class="card" data-product-id="11">
+            <div class="card-media" style="background-image:url('https://images.unsplash.com/photo-1474631245212-32dc3c8310c6?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=...')">
+              <span class="price top">349 TL</span>
+            </div>
+            <div class="card-body">
+              <span class="category">Hukuk</span>
+              <h3 class="card-title">Uluslararası Hukuk Zirvesi</h3>
+              <ul class="meta">
+                <li>📅 05 Nisan 2026</li>
+                <li>📍 İstanbul</li>
+              </ul>
+              <a class="card-cta" href="#">Detayları Gör</a>
+            </div>
+          </article>
+
+          <!-- 12 -->
+          <article class="card" data-product-id="12">
+            <div class="card-media" style="background-image:url('https://images.unsplash.com/photo-1529429617124-2f7f5c8fa7e2?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=...')">
+              <span class="price top">179 TL</span>
+            </div>
+            <div class="card-body">
+              <span class="category">Eğitim</span>
+              <h3 class="card-title">Eğitimde Yenilikler Konferansı</h3>
+              <ul class="meta">
+                <li>📅 20 Mayıs 2026</li>
+                <li>📍 Ankara</li>
+              </ul>
+              <a class="card-cta" href="#">Detayları Gör</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- KPI and footer reused -->
+    <section class="kpis">
+      <div class="kpi-row container">
+        <div class="kpi"><div class="kpi-number">500+</div><div class="kpi-label">Başarılı Etkinlik</div></div>
+        <div class="kpi"><div class="kpi-number">50 binden fazla</div><div class="kpi-label">Mutlu üyelik</div></div>
+        <div class="kpi"><div class="kpi-number">200+</div><div class="kpi-label">Uzman Konuşmacı</div></div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-col about"><div class="logo-square">K</div><div><h3 class="footer-brand">Kuantum</h3><p>Türkiye'nin önde gelen etkinlik platformu. Psikoloji, hukuk, eğitim ve daha fazla alanda profesyonel etkinlikler.</p></div></div>
+        <div class="footer-col links"><h4>Hızlı Bağlantılar</h4><ul><li><a href="events.html">Etkinlikler</a></li><li><a href="basvuru.html">Başvurular</a></li><li><a href="#about">Hakkımızda</a></li><li><a href="#contact">İletişim</a></li></ul></div>
+        <div class="footer-col follow"><h4>Bizi Takip Edin</h4><div class="social-icons"><a href="#" aria-label="instagram">📷</a><a href="#" aria-label="whatsapp">💬</a></div></div>
+      </div>
+    </footer>
+
+    <!-- Side panel (global) -->
+    <div id="sidePanelBackdrop" class="side-panel-backdrop" aria-hidden="true"></div>
+  <aside id="sidePanel" class="side-panel" aria-hidden="true">
+    <div class="side-panel-inner">
+      <div class="side-panel-pages">
+        <p class="side-panel-label">Menü</p>
+        <ul class="side-panel-list side-panel-nav-list">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="events.html">Etkinlikler</a></li>
+          <li><a href="about.html">Hakkımızda</a></li>
+          <li><a href="contact.html">İletişim</a></li>
+        </ul>
+      </div>
+      <div class="side-panel-divider"></div>
+      <div class="side-panel-header">
+        <h3>Popüler Etkinlikler</h3>
+        <button id="sidePanelClose" class="side-panel-close" aria-label="Kapat">✕</button>
+      </div>
+      <ul class="side-panel-list">
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="events.html">Etkinlikler</a></li>
+        <li><a href="about.html">Hakkımızda</a></li>
+        <li><a href="contact.html">İletişim</a></li>
+        <li><a href="#psikoloji" data-key="psikoloji">Psikoloji Zirvesi</a></li>
+        <li><a href="#hukuk" data-key="hukuk">Hukuk</a></li>
+        <li><a href="#psikiyatri" data-key="psikiyatri">Psikiyatri</a></li>
+        <li><a href="#egitim" data-key="egitim">Eğitim</a></li>
+      </ul>
+    </div>
+  </aside>
+  </main>
+
+  <script src="script.js"></script>
+  <script>
+    (function(){
+      function initSidePanel(){
+        var btn=document.getElementById('sideMenuBtn');
+        var panel=document.getElementById('sidePanel');
+        var backdrop=document.getElementById('sidePanelBackdrop');
+        var closeBtn=document.getElementById('sidePanelClose');
+        if(!btn||!panel||!backdrop)return;
+        function open(){panel.classList.add('active');backdrop.classList.add('active');document.body.style.overflow='hidden';}
+        function close(){panel.classList.remove('active');backdrop.classList.remove('active');document.body.style.overflow='';}
+        btn.addEventListener('click',function(e){e.preventDefault();panel.classList.contains('active')?close():open();});
+        backdrop.addEventListener('click',close);
+        if(closeBtn)closeBtn.addEventListener('click',close);
+      }
+      if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',initSidePanel);}else{initSidePanel();}
+    })();
+  </script>
+
+  <!-- Modal: Event Details -->
+  <div id="eventModal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 class="modal-title">Etkinlik Adı</h2>
+        <button class="modal-close" aria-label="Kapat">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-image"></div>
+        
+        <div class="modal-info-row">
+          <div class="modal-info-col">
+            <div class="modal-info-label">Tarih</div>
+            <div class="modal-info-value" data-field="tarih">Tarih bilgisi</div>
+          </div>
+          <div class="modal-info-col">
+            <div class="modal-info-label">Lokasyon</div>
+            <div class="modal-info-value" data-field="lokasyon">Lokasyon bilgisi</div>
+          </div>
+        </div>
+
+        <div class="modal-section">
+          <h3>Etkinlik Hakkında</h3>
+          <p>Psikiyatrik bozuklukların tanı ve tedavisinde yeniliklçi yaklaşımlar. Farmakolojik tedaviler ve psikterapi yöntemlerinin integrasyonu.</p>
+        </div>
+
+        <div class="modal-section">
+          <h3>Konuşmacılar</h3>
+          <p>Prof. Dr. Can Özkan (Biyolojik Psikiyatri), Doç. Dr. Elif Şahin (Çocuk Psikiyatristi), Uzm. Dr. Murat Aydın (Psikofarmakoloji)</p>
+        </div>
+
+        <div class="modal-section">
+          <h3>Etkinlik Gündemi</h3>
+          <p>Depresyon Tedavisinde Güncel Yaklaşımlar (09:30–11:30), Çocuk ve Ergen Psikiyatrisi (12:00–14:00), İlaç–Terapi İntegrasyonu (14:30–16:30), Olgu Sunumları (17:00–18:30)</p>
+        </div>
+
+        <div class="modal-section">
+          <h3>Hedef Kitle</h3>
+          <p>Psikiyatristler, psikologlar, aile hekimleri ve psikiyatri asistanları</p>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <div class="modal-price">Hemen Satın Al - 400 TL</div>
+        <button class="modal-buy-btn">Satın Al</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Checkout Modal -->
+  <div id="checkoutModal" class="checkout-modal">
+    <div class="checkout-content">
+      <div class="checkout-header">
+        <h2 class="checkout-title">Bilet Satın Al</h2>
+        <button class="checkout-close" aria-label="Kapat">✕</button>
+      </div>
+      <div class="checkout-body">
+        <p style="color:var(--muted);margin:0 0 24px;font-size:14px">Lütfen bilgilerinizi eksiksiyle doldurun</p>
+        
+        <div class="checkout-form-group">
+          <label for="ad-soyad">Ad Soyad *</label>
+          <input type="text" id="ad-soyad" name="ad-soyad" placeholder="said demiral" value="">
+        </div>
+
+        <div class="checkout-form-group">
+          <label for="email">E-posta *</label>
+          <input type="email" id="email" name="email" placeholder="saiddemiral41@gmail.com" value="">
+        </div>
+
+        <div class="checkout-form-group">
+          <label for="telefon">Telefon *</label>
+          <input type="tel" id="telefon" name="telefon" placeholder="05516841700" value="">
+        </div>
+
+        <div class="checkout-form-group">
+          <label for="bilet-adedi">Bilet Adedi</label>
+          <input type="number" id="bilet-adedi" name="bilet-adedi" min="1" value="1">
+        </div>
+
+        <div class="checkout-summary">
+          <div class="checkout-summary-row">
+            <span class="checkout-summary-label">Bilet Fiyatı:</span>
+            <span class="checkout-summary-value">299 TL</span>
+          </div>
+          <div class="checkout-summary-row">
+            <span class="checkout-summary-label">Toplam Tutar:</span>
+            <span class="checkout-summary-value checkout-total-amount">299 TL</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="checkout-footer">
+        <button class="checkout-btn-submit">Ödemeye Geç</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Payment Modal -->
+  <div id="paymentModal" class="payment-modal">
+    <div class="payment-content">
+      <div class="payment-left">
+        <form class="payment-form" autocomplete="on">
+        <h2 class="payment-title">
+          <div class="payment-icon">💳</div>
+          Ödeme Bilgileri
+        </h2>
+
+        <div class="payment-section">
+          <label class="payment-label">Kart Üzerindeki İsim *</label>
+          <input type="text" name="cc-name" autocomplete="cc-name" class="payment-input" placeholder="AHMET YILMAZ" value="">
+        </div>
+
+        <div class="payment-section">
+          <label class="payment-label">Kart Numarası *</label>
+          <input type="text" name="cc-number" autocomplete="cc-number" class="payment-input" inputmode="numeric" pattern="\\d{4} ?\\d{4} ?\\d{4} ?\\d{4}" placeholder="1234 5678 9012 3456" value="">
+        </div>
+
+        <div class="payment-section">
+          <label class="payment-label">Evet * Yıl * CVV *</label>
+          <div class="payment-input-group">
+            <input type="text" name="cc-exp-month" autocomplete="cc-exp-month" class="payment-input payment-input-small" placeholder="MM" maxlength="2" inputmode="numeric" value="">
+            <input type="text" name="cc-exp-year" autocomplete="cc-exp-year" class="payment-input payment-input-small" placeholder="YY" maxlength="2" inputmode="numeric" value="">
+            <input type="text" name="cc-csc" autocomplete="cc-csc" class="payment-input payment-input-cvv" placeholder="•••" maxlength="3" inputmode="numeric" value="">
+          </div>
+        </div>
+
+        <div class="payment-info-box">
+          <div class="payment-info-icon">🔒</div>
+          <div class="payment-info-text">
+            <strong>256-bit SSLÜyevenli Ödeme</strong>
+            Kart bilgileriniz şifrelenerek güvenli bir şekilde iletilir. Hiçbir bilgi saklanmaz.
+          </div>
+        </div>
+        <input type="hidden" name="cc-exp" class="cc-exp-hidden" value="">
+        </form>
+      </div>
+
+      <div class="payment-right">
+        <div class="payment-right-header">
+          <div class="payment-event-info">
+            <div class="payment-event-image" style="background-image:url('https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=400&auto=format&fit=crop')"></div>
+            <div class="payment-event-details">
+              <h4>Psikoloji zirvesi 2025</h4>
+              <p>📅 15 Haziran 2025</p>
+              <p>📍 İstanbul Kongre Merkezi</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="payment-summary-items">
+          <div class="payment-summary-item">
+            <span>Bilet (1x)</span>
+            <strong>299 TL</strong>
+          </div>
+          <div class="payment-summary-item">
+            <span>Hizmet Bedeli</span>
+            <strong>0 TL</strong>
+          </div>
+        </div>
+
+        <div class="payment-summary-total">
+          <span class="payment-summary-total-label">Toplam</span>
+          <span class="payment-summary-total-amount">299 TL</span>
+        </div>
+
+        <div class="payment-sms-info">
+          <div class="payment-sms-icon">💬</div>
+          <div>
+            <strong>Bilet SMS ile gönderilecek</strong><br>
+            Ödeme sonrasında bilet numaranız 05516841700 numarasına SMS ile iletilecektir.
+          </div>
+        </div>
+
+        <div class="payment-footer">
+          <button class="payment-btn-cancel">İptal</button>
+          <button class="payment-btn-pay">Ödemeyi Tamamla</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

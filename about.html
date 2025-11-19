@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="tr">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<title>Hakkımızda — Kuantum</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<header class="site-header">
+		<div class="container header-inner">
+			<div class="brand">
+				<div class="logo">K</div>
+				<div class="socials">
+					<a aria-label="instagram" href="#">📷</a>
+					<a aria-label="whatsapp" href="#">💬</a>
+				</div>
+			</div>
+			<nav class="main-nav" role="navigation" aria-label="Ana menü">
+				<a class="nav-item" href="index.html">Ana Sayfa</a>
+				<a class="nav-item" href="events.html">Etkinlikler</a>
+				<a class="nav-item" href="about.html">Hakkımızda</a>
+				<a class="nav-item" href="contact.html">İletişim</a>
+			</nav>
+			<button id="sideMenuBtn" class="side-menu-btn" aria-label="Etkinlikler Menü">☰</button>
+		</div>
+	</header>
+
+	<main>
+		<section class="hero">
+			<div class="container hero-inner">
+				<h1 class="hero-title">Hakkımızda</h1>
+				<p class="hero-sub">Kuantum, Türkiye'nin en özet profesyonel etkinlik platformudur. Psikoloji, hukuk, psikiyatri ve eğitim alanlarını bir araya getiriyoruz.</p>
+			</div>
+		</section>
+
+		<section class="about-cards" style="padding:48px 0">
+			<div class="container" style="display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch">
+				<div class="about-card" style="background:#fff;border-radius:12px;padding:28px;border:1px solid rgba(242,180,0,0.06)">
+					<div style="display:flex;align-items:flex-start;gap:12px">
+						<div style="width:44px;height:44px;border-radius:12px;background:rgba(242,180,0,0.15);display:flex;align-items:center;justify-content:center;font-size:22px;color:var(--yellow)">🎯</div>
+						<div>
+							<h3 style="margin:0 0 12px;font-size:20px">Misyonumuz</h3>
+							<p style="margin:0;color:var(--muted);line-height:1.6">Profesyonel gelişim ve bilgi paylaşımı için kaliteli etkinlikler düzenleyerek, sektör profesyonellerinin kariyerlerini ilerletmelerine yardımcı olmak ve Türkiye'nin en güvenilir etkinlik platformu olmaktır.</p>
+						</div>
+					</div>
+				</div>
+
+				<div class="about-card" style="background:#f7f8fa;border-radius:12px;padding:28px;border:1px solid rgba(0,0,0,0.04)">
+					<div style="display:flex;align-items:flex-start;gap:12px">
+						<div style="width:44px;height:44px;border-radius:12px;background:#000;display:flex;align-items:center;justify-content:center;font-size:22px;color:#fff">↗️</div>
+						<div>
+							<h3 style="margin:0 0 12px;font-size:20px">Vizyonumuz</h3>
+							<p style="margin:0;color:var(--muted);line-height:1.6">Türkiye'de profesyonel eğitim ve gelişim kültürünü yaygınlaştırmak, uluslararası standartlarda etkinlikler düzenleyerek sürekli bölgesel bilgi ve deneyim merkezi haline getirmek.</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="values" style="padding:36px 0 80px">
+			<div class="container" style="text-align:center">
+				<h2 style="margin-bottom:22px">Değerlerimiz</h2>
+				<div style="display:flex;gap:30px;justify-content:center;flex-wrap:wrap">
+					<div style="width:220px;text-align:center">
+						<div style="width:64px;height:64px;border-radius:12px;background:var(--yellow);display:inline-flex;align-items:center;justify-content:center;margin-bottom:12px;font-size:26px">🏅</div>
+						<h4 style="margin:0 0 8px">Kalite</h4>
+						<p style="margin:0;color:var(--muted);font-size:14px;line-height:1.6">Her etkinliğimizde en yüksek standartları koruyarak, ürünlerimize muhteşem deneyimler sunuyoruz.</p>
+					</div>
+
+					<div style="width:220px;text-align:center">
+						<div style="width:64px;height:64px;border-radius:12px;background:#000;color:#fff;display:inline-flex;align-items:center;justify-content:center;margin-bottom:12px;font-size:26px">👥</div>
+						<h4 style="margin:0 0 8px">Topluluk</h4>
+						<p style="margin:0;color:var(--muted);font-size:14px;line-height:1.6">Profesyonelleri bir araya getirerek güçlü bir ağ oluşturuyor ve işbirliklerini sürdürüyoruz.</p>
+					</div>
+
+					<div style="width:220px;text-align:center">
+						<div style="width:64px;height:64px;border-radius:12px;background:var(--yellow);display:inline-flex;align-items:center;justify-content:center;margin-bottom:12px;font-size:26px">💡</div>
+						<h4 style="margin:0 0 8px">İnovasyon</h4>
+						<p style="margin:0;color:var(--muted);font-size:14px;line-height:1.6">Sürekli teknolojik ve pedagojik gelişmeleri takip ederek yenilikçi etkinlik deneyimleri sunuyoruz.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- reuse KPI and footer -->
+		<section class="kpis">
+			<div class="kpi-row container">
+				<div class="kpi"><div class="kpi-number">500+</div><div class="kpi-label">Başarılı Etkinlik</div></div>
+				<div class="kpi"><div class="kpi-number">50 binden fazla</div><div class="kpi-label">Mutlu üyelik</div></div>
+				<div class="kpi"><div class="kpi-number">200+</div><div class="kpi-label">Uzman Konuşmacı</div></div>
+			</div>
+		</section>
+
+		<footer class="site-footer">
+			<div class="container footer-inner">
+				<div class="footer-col about"><div class="logo-square">K</div><div><h3 class="footer-brand">Kuantum</h3><p>Türkiye'nin önde gelen etkinlik platformu. Psikoloji, hukuk, eğitim ve daha fazla alanda profesyonel etkinlikler.</p></div></div>
+				<div class="footer-col links"><h4>Hızlı Bağlantılar</h4><ul><li><a href="events.html">Etkinlikler</a></li><li><a href="basvuru.html">Başvurular</a></li><li><a href="about.html">Hakkımızda</a></li><li><a href="#contact">İletişim</a></li></ul></div>
+				<div class="footer-col follow"><h4>Bizi Takip Edin</h4><div class="social-icons"><a href="#" aria-label="instagram">📷</a><a href="#" aria-label="whatsapp">💬</a></div></div>
+			</div>
+		</footer>
+
+		<!-- Side panel (global) -->
+		<div id="sidePanelBackdrop" class="side-panel-backdrop" aria-hidden="true"></div>
+		<aside id="sidePanel" class="side-panel" aria-hidden="true">
+			<div class="side-panel-inner">
+				<div class="side-panel-pages">
+					<p class="side-panel-label">Menü</p>
+					<ul class="side-panel-list side-panel-nav-list">
+						<li><a href="index.html">Ana Sayfa</a></li>
+						<li><a href="events.html">Etkinlikler</a></li>
+						<li><a href="about.html">Hakkımızda</a></li>
+						<li><a href="contact.html">İletişim</a></li>
+					</ul>
+				</div>
+				<div class="side-panel-divider"></div>
+				<div class="side-panel-header">
+					<h3>Popüler Etkinlikler</h3>
+					<button id="sidePanelClose" class="side-panel-close" aria-label="Kapat">✕</button>
+				</div>
+				<ul class="side-panel-list">
+					<li><a href="#psikoloji" data-key="psikoloji">Psikoloji Zirvesi</a></li>
+					<li><a href="#hukuk" data-key="hukuk">Hukuk</a></li>
+					<li><a href="#psikiyatri" data-key="psikiyatri">Psikiyatri</a></li>
+					<li><a href="#egitim" data-key="egitim">Eğitim</a></li>
+				</ul>
+			</div>
+		</aside>
+	</main>
+	<script src="script.js"></script>
+	<script>
+	(function(){
+		function initSidePanel(){
+			var btn=document.getElementById('sideMenuBtn');
+			var panel=document.getElementById('sidePanel');
+			var backdrop=document.getElementById('sidePanelBackdrop');
+			var closeBtn=document.getElementById('sidePanelClose');
+			if(!btn||!panel||!backdrop)return;
+			function open(){panel.classList.add('active');backdrop.classList.add('active');document.body.style.overflow='hidden';}
+			function close(){panel.classList.remove('active');backdrop.classList.remove('active');document.body.style.overflow='';}
+			btn.addEventListener('click',function(e){e.preventDefault();panel.classList.contains('active')?close():open();});
+			backdrop.addEventListener('click',close);
+			if(closeBtn)closeBtn.addEventListener('click',close);
+		}
+		if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',initSidePanel);}else{initSidePanel();}
+	})();
+	</script>
+</body>
+</html>

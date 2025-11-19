@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>İletişim — Kuantum</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo">K</div>
+        <div class="socials">
+          <a aria-label="instagram" href="#">📷</a>
+          <a aria-label="whatsapp" href="#">💬</a>
+        </div>
+      </div>
+      <nav class="main-nav" role="navigation" aria-label="Ana menü">
+        <a class="nav-item" href="index.html">Anasayfa</a>
+        <a class="nav-item" href="events.html">Etkinlikler</a>
+        <a class="nav-item" href="about.html">Hakkımızda</a>
+        <a class="nav-item active" href="contact.html">İletişim</a>
+      </nav>
+      <button id="sideMenuBtn" class="side-menu-btn" aria-label="Etkinlikler Menü">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <h1 class="hero-title">İletişim</h1>
+        <p class="hero-sub">Sorularınız için bize ulaşın, size yardımcı olabilmek mutluluk duyarız</p>
+      </div>
+    </section>
+
+    <section style="padding:48px 0">
+      <div class="container" style="display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start">
+
+        <div style="display:flex;flex-direction:column;gap:18px">
+          <div style="background:#fff;border-radius:12px;padding:22px;box-shadow:0 12px 30px rgba(16,24,40,0.06)">
+            <h3 style="margin:0 0 12px">İletişim Bilgileri</h3>
+            <div style="display:flex;gap:12px;align-items:flex-start">
+              <div style="width:48px;height:48px;border-radius:10px;background:rgba(242,180,0,0.12);display:flex;align-items:center;justify-content:center">✉️</div>
+              <div>
+                <strong>E-posta</strong>
+                <div style="color:var(--muted);margin-top:6px">info@kuantum.com<br>destek@kuantum.com</div>
+              </div>
+            </div>
+
+            <div style="height:12px"></div>
+            <div style="display:flex;gap:12px;align-items:flex-start">
+              <div style="width:48px;height:48px;border-radius:10px;background:rgba(242,180,0,0.12);display:flex;align-items:center;justify-content:center">📞</div>
+              <div>
+                <strong>Telefon</strong>
+                <div style="color:var(--muted);margin-top:6px">+90 (212) 555 0000<br>+90 (532) 555 0000</div>
+              </div>
+            </div>
+
+            <div style="height:12px"></div>
+            <div style="display:flex;gap:12px;align-items:flex-start">
+              <div style="width:48px;height:48px;border-radius:10px;background:rgba(242,180,0,0.12);display:flex;align-items:center;justify-content:center">📍</div>
+              <div>
+                <strong>Adres</strong>
+                <div style="color:var(--muted);margin-top:6px">Örnek Mahallesi, Kuantum Plaza<br>No: 123, Kat: 5<br>Beşiktaş, İstanbul, Türkiye</div>
+              </div>
+            </div>
+          </div>
+
+          <div style="background:#000;color:#fff;border-radius:12px;padding:20px">
+            <h4 style="margin:0 0 8px">Çalışma Saatleri</h4>
+            <div style="display:flex;justify-content:space-between;gap:12px;color:#ddd">
+              <div>
+                <div>Pazartesi - Cuma:</div>
+                <div>Cumartesi:</div>
+                <div>Pazar:</div>
+              </div>
+              <div style="text-align:right">
+                <div>09:00 - 18:00</div>
+                <div>10:00 - 16:00</div>
+                <div>Kapalı</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div style="background:#fff;border-radius:12px;padding:22px;box-shadow:0 12px 30px rgba(16,24,40,0.06)">
+          <h3 style="margin:0 0 12px">Bize Yazın</h3>
+          <form id="contactForm">
+            <label style="display:block;margin-bottom:8px">Adınız *</label>
+            <input type="text" placeholder="Adınız Soyadınız" style="width:100%;padding:10px;border:1px solid #eee;border-radius:8px;margin-bottom:12px">
+
+            <label style="display:block;margin-bottom:8px">E-posta *</label>
+            <input type="email" placeholder="ornek@email.com" style="width:100%;padding:10px;border:1px solid #eee;border-radius:8px;margin-bottom:12px">
+
+            <label style="display:block;margin-bottom:8px">Konu *</label>
+            <input type="text" placeholder="Mesajınızın konusu" style="width:100%;padding:10px;border:1px solid #eee;border-radius:8px;margin-bottom:12px">
+
+            <label style="display:block;margin-bottom:8px">Mesajınız *</label>
+            <textarea placeholder="Mesajınızı buraya yazın..." style="width:100%;padding:10px;border:1px solid #eee;border-radius:8px;min-height:120px;margin-bottom:12px"></textarea>
+
+            <button type="submit" class="btn btn-primary" style="display:flex;align-items:center;gap:10px">✈️ Mesajı Gönder</button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="kpis">
+      <div class="kpi-row container">
+        <div class="kpi"><div class="kpi-number">500+</div><div class="kpi-label">Başarılı Etkinlik</div></div>
+        <div class="kpi"><div class="kpi-number">50 binden fazla</div><div class="kpi-label">Mutlu üyelik</div></div>
+        <div class="kpi"><div class="kpi-number">200+</div><div class="kpi-label">Uzman Konuşmacı</div></div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-col about"><div class="logo-square">K</div><div><h3 class="footer-brand">Kuantum</h3><p>Türkiye'nin önde gelen etkinlik platformu. Psikoloji, hukuk, eğitim ve daha fazla alanda profesyonel etkinlikler.</p></div></div>
+        <div class="footer-col links"><h4>Hızlı Bağlantılar</h4><ul><li><a href="events.html">Etkinlikler</a></li><li><a href="basvuru.html">Başvurular</a></li><li><a href="about.html">Hakkımızda</a></li><li><a href="contact.html">İletişim</a></li></ul></div>
+        <div class="footer-col follow"><h4>Bizi Takip Edin</h4><div class="social-icons"><a href="#" aria-label="instagram">📷</a><a href="#" aria-label="whatsapp">💬</a></div></div>
+      </div>
+    </footer>
+
+    <!-- Side panel (global) -->
+    <div id="sidePanelBackdrop" class="side-panel-backdrop" aria-hidden="true"></div>
+    <aside id="sidePanel" class="side-panel" aria-hidden="true">
+      <div class="side-panel-inner">
+        <div class="side-panel-pages">
+          <p class="side-panel-label">Menü</p>
+          <ul class="side-panel-list side-panel-nav-list">
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="events.html">Etkinlikler</a></li>
+            <li><a href="about.html">Hakkımızda</a></li>
+            <li><a href="contact.html">İletişim</a></li>
+          </ul>
+        </div>
+        <div class="side-panel-divider"></div>
+        <div class="side-panel-header">
+          <h3>Popüler Etkinlikler</h3>
+          <button id="sidePanelClose" class="side-panel-close" aria-label="Kapat">✕</button>
+        </div>
+        <ul class="side-panel-list">
+          <li><a href="#psikoloji" data-key="psikoloji">Psikoloji Zirvesi</a></li>
+          <li><a href="#hukuk" data-key="hukuk">Hukuk</a></li>
+          <li><a href="#psikiyatri" data-key="psikiyatri">Psikiyatri</a></li>
+          <li><a href="#egitim" data-key="egitim">Eğitim</a></li>
+        </ul>
+      </div>
+    </aside>
+  </main>
+  <script src="script.js"></script>
+  <script>
+    (function(){
+      function initSidePanel(){
+        var btn=document.getElementById('sideMenuBtn');
+        var panel=document.getElementById('sidePanel');
+        var backdrop=document.getElementById('sidePanelBackdrop');
+        var closeBtn=document.getElementById('sidePanelClose');
+        if(!btn||!panel||!backdrop)return;
+        function open(){panel.classList.add('active');backdrop.classList.add('active');document.body.style.overflow='hidden';}
+        function close(){panel.classList.remove('active');backdrop.classList.remove('active');document.body.style.overflow='';}
+        btn.addEventListener('click',function(e){e.preventDefault();panel.classList.contains('active')?close():open();});
+        backdrop.addEventListener('click',close);
+        if(closeBtn)closeBtn.addEventListener('click',close);
+      }
+      if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',initSidePanel);}else{initSidePanel();}
+    })();
+  </script>
+</body>
+</html>
